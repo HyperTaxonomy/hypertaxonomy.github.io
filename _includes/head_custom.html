@@ -1,0 +1,14 @@
+<!-- Custom <head> additions for the HyperTaxonomy landing site. -->
+
+<!-- Versioned favicon link: browsers cache favicons aggressively, so bump ?v= whenever favicon.ico changes. -->
+<link rel="icon" href="{{ '/favicon.ico' | relative_url }}?v=21" type="image/x-icon">
+
+<!-- Large icon for iOS home screens and some link-preview tools. Deliberately not a
+     rel="icon": browsers could then pick it for tabs and downscale it instead of
+     using the hand-tuned small sizes in favicon.ico. Link previews use og:image
+     (set in _config.yml). -->
+<link rel="apple-touch-icon" href="{{ '/apple-touch-icon.png' | relative_url }}">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
