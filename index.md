@@ -47,7 +47,7 @@ and do more when HyperTaxonomy is present, but don't require it;
     <p class="plugin-card-desc">At its simplest, it organizes your terms: arrange tags, categories, and custom terms into nested groups, manage them in bulk, and display them — as term lists, collapsible trees, or filtered tag clouds — anywhere on your site. From there, model any semantic connection in your domain: inclusions (any term pulls in another's posts), group inclusions, synonyms (mutual inclusions), redirects — or define your own relationships between terms. Enrich archives with descriptions and sticky posts, order posts by recent comment activity or various other criteria, build faceted search widgets — all from the WordPress admin, no coding required. As the suite's hub, it also surfaces companion plugin data — locations from As the Crow Flies and mapped peer site terms from TermConnect — through a single API, so consumers like WP-SKOS read everything in one place.</p>
     <div class="plugin-card-footer">
       <span class="req-badge">Requires nothing</span>
-      <span class="plugin-links"><a href="https://hypertaxonomy.org/hypertaxonomy/">Docs</a><a href="https://github.com/HyperTaxonomy/hypertaxonomy">GitHub</a></span>
+      <span class="plugin-links"><a href="https://hypertaxonomy.org/hypertaxonomy/">Docs</a><a href="https://wordpress.org/plugins/hypertaxonomy/">WordPress.org</a><a href="https://github.com/HyperTaxonomy/hypertaxonomy">GitHub</a></span>
     </div>
   </div>
   <div class="plugin-card">
@@ -92,7 +92,7 @@ and do more when HyperTaxonomy is present, but don't require it;
     <p class="plugin-card-desc">Attach one or more physical locations (addresses and/or coordinates) to any taxonomy term and filter WordPress content by distance — from any postal code, IP or browser geolocation, or from a chosen reference point. No map API key required; works worldwide.</p>
     <div class="plugin-card-footer">
       <span class="req-badge">Requires nothing · better with HyperTaxonomy</span>
-      <span class="plugin-links"><a href="https://hypertaxonomy.org/as-the-crow-flies/">Docs</a><a href="https://github.com/HyperTaxonomy/as-the-crow-flies">GitHub</a></span>
+      <span class="plugin-links"><a href="https://hypertaxonomy.org/as-the-crow-flies/">Docs</a><a href="https://wordpress.org/plugins/as-the-crow-flies/">WordPress.org</a><a href="https://github.com/HyperTaxonomy/as-the-crow-flies">GitHub</a></span>
     </div>
   </div>
   <div class="plugin-card">
