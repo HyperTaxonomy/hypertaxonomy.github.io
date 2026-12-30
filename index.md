@@ -62,7 +62,7 @@ and do more when HyperTaxonomy is present, but don't require it;
     <p class="plugin-card-desc">Connect your term vocabulary to the global web of knowledge. Attach external identifiers (peer sites' tags and categories, Wikipedia links, GeoNames IDs, or any other URI), delegate term definitions to authoritative sources of your choice, mirror shared vocabularies from peers locally, and pull related content from a decentralized network of trusted sites and feeds — curated, not crawled.</p>
     <div class="plugin-card-footer">
       <span class="req-badge">Requires nothing · better with HyperTaxonomy</span>
-      <span class="plugin-links"><a href="https://hypertaxonomy.org/termconnect/">Docs</a><a href="https://github.com/HyperTaxonomy/termconnect">GitHub</a></span>
+      <span class="plugin-links"><a href="https://hypertaxonomy.org/termconnect/">Docs</a><a href="https://wordpress.org/plugins/termconnect/">WordPress.org</a><a href="https://github.com/HyperTaxonomy/termconnect">GitHub</a></span>
     </div>
   </div>
   <div class="plugin-card">
